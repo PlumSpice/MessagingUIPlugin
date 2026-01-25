@@ -49,7 +49,7 @@ public class MsgCommand extends AbstractPlayerCommand {
         String playerName = playerNameArg.get(commandContext);
         String msgInput = msgInputArg.get(commandContext);
 
-        if (msgInput.charAt(0) == '"' && msgInput.charAt(msgInput.length() - 1) == '"') {
+        if ( msgInput != null && msgInput.charAt(0) == '"' && msgInput.charAt(msgInput.length() - 1) == '"') {
             msgInput = msgInput.substring(1, msgInput.length() - 1);
         }
 
