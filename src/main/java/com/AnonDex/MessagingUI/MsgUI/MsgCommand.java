@@ -49,6 +49,10 @@ public class MsgCommand extends AbstractPlayerCommand {
         String playerName = playerNameArg.get(commandContext);
         String msgInput = msgInputArg.get(commandContext);
 
+        if (msgInput.charAt(0) == '"' && msgInput.charAt(msgInput.length() - 1) == '"') {
+            msgInput = msgInput.substring(1, msgInput.length() - 1);
+        }
+
         MsgUIPage page = new MsgUIPage(playerRef);
 
         if (playerName != null && msgInput != null) {
@@ -57,6 +61,9 @@ public class MsgCommand extends AbstractPlayerCommand {
 
         } else if (playerName != null) {
             page.playerNameTemp = playerName;
+        }
+        else if (msgInput != null) {
+            page.msgInputTemp = msgInput;
         }
         player.getPageManager().openCustomPage(ref, store, page);
     }
