@@ -1,7 +1,8 @@
 # MessaginUI Plugin for Hytale
 
 A Private Messaging Plugin that works as both a command based messaging, and a UI based messaging with a seperate screen for messaging another player.
-Note: command can be used by anyone, and is not restricted by OP, or configuration changes for the commands to be run by anyone.
+<br>
+<b>Note:</b> command can be used by anyone, and is not restricted by OP, or configuration changes for the commands to be run by anyone.
 
 ### Commands
 • <b>/msg :</b> Opens the Messaging screen, type the playername and message and send to send the message.
@@ -28,7 +29,7 @@ Note: command can be used by anyone, and is not restricted by OP, or configurati
 <br>
 You will always get a confirmation of weather the msg was sent or the player was not found.
 <br><br>
-<b>Note:</b> Currently when using command you need to use "" to contain the message or game thinks that each work is a seperate argument anf gives incorrect command
+<b>Note:</b> Currently when using command you need to use "" to contain the message or game thinks that each work is a seperate argument and gives incorrect command
 <br>
 
 ### Future Plans
