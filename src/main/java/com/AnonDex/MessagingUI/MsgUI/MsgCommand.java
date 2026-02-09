@@ -7,9 +7,7 @@ import com.hypixel.hytale.protocol.GameMode;
 import com.hypixel.hytale.server.core.Message;
 import com.hypixel.hytale.server.core.NameMatching;
 import com.hypixel.hytale.server.core.command.system.CommandContext;
-import com.hypixel.hytale.server.core.command.system.arguments.system.DefaultArg;
 import com.hypixel.hytale.server.core.command.system.arguments.system.OptionalArg;
-import com.hypixel.hytale.server.core.command.system.arguments.system.RequiredArg;
 import com.hypixel.hytale.server.core.command.system.arguments.types.ArgTypes;
 import com.hypixel.hytale.server.core.command.system.basecommands.AbstractPlayerCommand;
 import com.hypixel.hytale.server.core.entity.entities.Player;
@@ -26,7 +24,7 @@ public class MsgCommand extends AbstractPlayerCommand {
     private final OptionalArg<String> msgInputArg;
 
     public MsgCommand() {
-        super("msg", "Command to Send Another Player Message", false);
+        super("sm", "Command to Send Another Player Message", false);
         this.setPermissionGroup(GameMode.Adventure); // Allows the command to be used by anyone, not just OP
 
         playerNameArg = withOptionalArg("p", "Name of Receiver Player", ArgTypes.STRING);
